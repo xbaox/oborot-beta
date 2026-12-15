@@ -1,0 +1,1 @@
+import{qi as e}from"./s-BMQwDPZ6.js";import{c as t,l as n}from"./s-GwjmVRVe.js";var r=100;async function i(i){let a=i.tables.settings[0]?.lastSeenVersion;if(a&&n(a)&&t(`1.15.1`,a)){for(;new URLSearchParams(window.location.search).has(`sheet`);)await new Promise(e=>window.setTimeout(e,r));await e({lastSeenVersion:a})}}export{i as asUpdated};

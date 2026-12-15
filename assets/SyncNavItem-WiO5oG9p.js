@@ -1,0 +1,1 @@
+import{y as e}from"./step-icons-Dw6zIjqH.js";import{a as t,do as n}from"./s-BMQwDPZ6.js";var r=n();function i({active:n}){return(0,r.jsx)(t,{item:{key:`sync`,icon:e},active:n})}export{i as SyncNavItem};
