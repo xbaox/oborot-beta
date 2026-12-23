@@ -1,0 +1,1 @@
+var e=[`price`,`battery`,`condition`,`kit`,`defects`,`imei`],t=[`saleTextParts`,`saleSignature`],n=[`globe`],r=[`hub`],i=1e3;function a(e){return Number.isInteger(e)&&e>=1&&e<=99}function o(e,t){return a(e)&&t<=e}export{i as a,r as i,o as n,e as o,n as r,t as s,a as t};

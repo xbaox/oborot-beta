@@ -1,0 +1,1 @@
+import{in as e,rn as t}from"./s-CcAvfWH.js";import{m as n}from"./s-C_s8Rcb.js";async function r(r,i,a){try{let{undo:t}=await n((r.group?.units??[r.device]).map(e=>e.id));return e(a(`stock.deletedMany`,{count:i,model:r.look.model}),t,a,r.look.model),!0}catch(e){return t(e,a),!1}}export{r as deleteRowWithUndo};
